@@ -23,8 +23,12 @@ body {
     margin: 0 auto;
     padding: 65px 30px;
     color: #eeeeee;
-    background:
-        radial-gradient(ellipse at 50% 0%, #34373c 0%, #202226 45%, #151619 100%);
+    background-color: #151619;
+    background-image: url("archive-background.png");
+    background-position: center top;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
     min-height: 100vh;
 }
 
@@ -34,7 +38,15 @@ h1 {
     font-weight: 500;
     margin: 0 0 12px;
 }
+.project-links a {
+    color: #d6b56d;
+    text-decoration: none;
+}
 
+.project-links a:hover {
+    color: #f0d58a;
+    text-decoration: underline;
+}
 h2 {
     font-size: 1.3em;
     margin-bottom: 18px;
