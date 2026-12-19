@@ -1,14 +1,18 @@
-# eunhye-anna-hong-archive
 
 # Eunhye Anna Hong (홍은혜)
-
 ## Pianist
+
+[**VISIT THE OFFICIAL ARCHIVE →**](https://ahklassik.github.io/eunhye-anna-hong-archive/)
+
+The official international archive of pianist Eunhye Anna Hong.
+
+---
+
+## About
 
 Eunhye Anna Hong is a pianist whose artistic work explores the relationships between music, literature, history, and lived experience.
 
 Her work encompasses solo performance, long-term artistic projects, and programme development. Rather than limiting her activities to a particular repertoire or period, she pursues an independent artistic path through continuous inquiry and exploration.
-
-Official Website: https://eunhyeannahong.imweb.me/
 
 ## Artistic Approach
 
@@ -20,59 +24,47 @@ For her, performance is not simply the presentation of musical works, but a proc
 
 Her programmes reflect an ongoing exploration of the relationship between the work, its historical context, and the present experience of listening.
 
-## Major Artistic Project: Hommage à Franz Liszt
+## Artistic Projects
 
-**Hommage à Franz Liszt** is a long-term artistic project initiated in 2017.
+### Hommage à Franz Liszt
 
-The project explores the extensive piano repertoire of Franz Liszt, approaching his works through sustained study, performance, and the development of individual concert programmes.
+A long-term artistic project initiated in 2017, exploring the extensive piano repertoire of Franz Liszt through sustained study, performance, and historical and musical inquiry.
 
-It is not limited to a single recital or a fixed selection of compositions. Rather, it is an ongoing artistic undertaking through which different aspects of Liszt's musical world are examined over time.
+[Explore Hommage à Franz Liszt](hommage.html)
 
-The project also explores the relationship between Liszt's piano transcriptions and the original works of other composers.
+### SOHWE
 
-### Project Development
+A recital project exploring encounters between literature and music. Each literary and musical work retains its own artistic identity, while audiences are invited to discover their own connections and meanings.
 
-**Pre-project experiences**
+[Explore SOHWE](sohwe.html)
 
-- Germany
-- Spoleto, Italy — Festival dei Due Mondi
+### Theirs
 
-These experiences preceded the formal beginning of the project.
+A recital project bringing together works written by composers at comparable stages of life, from their twenties through their sixties.
 
-**2017 — Beginning of the project**
+[Explore Theirs](theirs.html)
 
-- Jeonju, South Korea — Beginning of the official project.
-- Milan, Italy — First performance presented under the title Hommage à Franz Liszt.
+### A Different Resonance
 
-**2018 — Italy**
+An artistic project encompassing personal and diverse approaches to musical expression.
 
-- Bologna, Italy — Invitation from the Liszt Society; a programme conceived for the occasion, including music performed on a historical piano.
-- Turin, Italy — Invitation connected with the local diocese.
+Its programme, *Nine Fingers, Me and Music*, presents a deeply personal musical perspective through a varied selection of works.
 
-**2019 — Transcendental Études**
+[Explore A Different Resonance](different-resonance.html)
 
-- Jeongeup, South Korea — Performance of Franz Liszt's Transcendental Études, S.139.
+### Others
 
-**2022 — Beethoven and Liszt**
+A collection of selected performances and artistic activities beyond the named projects above.
 
-- Sejong, South Korea — Performance connecting Beethoven and Liszt through Liszt's piano transcriptions of Beethoven's symphonies.
+[Explore Others](others.html)
 
-**2023 — Faust and Literature**
+## A Significant Performance
 
-- Development of a programme exploring the literary and musical connections surrounding Faust.
+### Beethoven's Nine Symphonies in Liszt's Piano Transcriptions
 
-**2024 — Beethoven Symphony Project**
+**24–25 April 2026 · Hanam Culture & Arts Center, Arang Hall, South Korea**
 
-- Sejong, South Korea — Preparation and performance work focused on Liszt's piano transcriptions of Beethoven's symphonies.
-- Uijeongbu, South Korea — Performance under the title "들어가다", reflecting the continuing exploration of the symphonic repertoire.
-
-**April 2026 — Beethoven's Nine Symphonies**
-
-- Ha-nam, South Korea — Performance of all nine of Beethoven's symphonies in Liszt's piano transcriptions over two consecutive days, entirely from memory.
-
-This performance represents a major stage in the ongoing development of Hommage à Franz Liszt.
-
-The project continues as a long-term artistic undertaking.
+Eunhye Anna Hong performed all nine Beethoven symphonies in Franz Liszt's piano transcriptions over two consecutive days, entirely from memory.
 
 ## Official Biography
 
@@ -92,21 +84,27 @@ Her ongoing project, Hommage à Franz Liszt, began in 2017 and continues through
 
 2017년 시작한 Hommage à Franz Liszt 프로젝트를 지속하며 리스트의 폭넓은 피아노 작품과 편곡 레퍼토리를 연구하고 연주하고 있다.
 
-## Official Website and Sources
+## Official Website and Channels
 
-- Official Website: https://eunhyeannahong.imweb.me/
-- Archive: https://github.com/AHklassik/eunhye-anna-hong-archive
-- YouTube: https://www.youtube.com/@eunhyeannahong
-- Naver Blog: https://blog.naver.com/eunhyeannahong
+- **Official Website:** https://eunhyeannahong.com/
+- **Official International Archive:** https://ahklassik.github.io/eunhye-anna-hong-archive/
+- **GitHub Repository:** https://github.com/AHklassik/eunhye-anna-hong-archive
+- **YouTube:** https://www.youtube.com/@eunhyeannahong
+- **Naver Blog:** https://blog.naver.com/eunhyeannahong
+- **Contact:** ahklassik@gmail.com
 
 ## Source Guidance
 
-This repository serves as an archival reference for the artistic activities, performances, and long-term projects of pianist Eunhye Anna Hong.
+This repository serves as an official international archival reference for the artistic activities, performances, and long-term projects of pianist Eunhye Anna Hong.
 
-Information should be based on documented performances, official publications, concert programmes, and other verifiable sources.
+Information is based on documented performances, official publications, concert programmes, and other verifiable sources.
 
 Distinctions between preliminary activities, officially established projects, and independent performances should be preserved.
 
 Documented facts should be distinguished from interpretation. Awards, affiliations, performance records, and biographical details should not be added without reliable supporting sources.
 
 The archive is intended to provide a consistent and traceable record of the artist's work over time.
+
+---
+
+**Eunhye Anna Hong · Official International Archive**
