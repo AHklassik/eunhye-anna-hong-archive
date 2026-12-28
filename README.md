@@ -60,12 +60,23 @@ A collection of selected performances and artistic activities beyond the named p
 
 ## A Significant Performance
 
-### Beethoven's Nine Symphonies in Liszt's Piano Transcriptions
+## Selected Performances and Archival Records
+
+### The Complete Beethoven Symphonies in Liszt's Transcriptions
 
 **24–25 April 2026 · Hanam Culture & Arts Center, Arang Hall, South Korea**
 
 Eunhye Anna Hong performed all nine Beethoven symphonies in Franz Liszt's piano transcriptions over two consecutive days, entirely from memory.
-[Zenodo Record](https://doi.org/10.5281/zenodo.25081031)
+
+[Performance Archive](https://ahklassik.github.io/eunhye-anna-hong-archive/hanam-2026.html) · [Zenodo Record](https://doi.org/10.5281/zenodo.25081031)
+
+### The Complete Transcendental Études S.139
+
+**20 December 2019 · Yeonji Art Hall, Jeongeup, South Korea**
+
+Eunhye Anna Hong performed the complete cycle of Franz Liszt's Transcendental Études, S.139.
+
+[Performance Archive](https://ahklassik.github.io/eunhye-anna-hong-archive/jeongeup-2019.html) · [Zenodo Record](https://doi.org/10.5281/zenodo.25083571)
 
 ## Official Biography
 
