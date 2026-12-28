@@ -58,6 +58,14 @@ A collection of selected performances and artistic activities beyond the named p
 
 [Explore Others](others.html)
 
+### Franz Liszt – Repertoire
+
+A comprehensive listing of piano works by Franz Liszt.
+
+[Explore Franz Liszt – Repertoire](liszt-repertoire.html)
+
+
+
 ## A Significant Performance
 
 ## Selected Performances and Archival Records
